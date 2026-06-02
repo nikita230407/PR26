@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.pr26"
+    namespace = "com.example.PR26-pr-23.103-fn"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.pr26"
+        applicationId = "com.example.PR26-pr-23.103-fn"
         minSdk = 34
         targetSdk = 36
         versionCode = 1
