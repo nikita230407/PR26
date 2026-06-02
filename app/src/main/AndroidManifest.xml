@@ -8,7 +8,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Pr26">
+        android:theme="@style/Theme.PR26-pr-23.103-fn">
 
         <activity
             android:name=".MainActivity"
